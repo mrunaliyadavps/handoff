@@ -15,7 +15,8 @@
   "scripts": {
     "pretest": "node examples/build-fixture.mjs",
     "test": "node --test test/*.test.mjs",
-    "demo": "node examples/build-fixture.mjs && node bin/handoff.mjs lint examples/checkout/design.json --tokens examples/checkout/variables.json; node bin/handoff.mjs verify examples/checkout/drifted.html --ref examples/checkout/reference.png --tokens examples/checkout/variables.json"
+    "demo": "node examples/build-fixture.mjs && node bin/handoff.mjs lint examples/checkout/design.json --tokens examples/checkout/variables.json; node bin/handoff.mjs verify examples/checkout/drifted.html --ref examples/checkout/reference.png --tokens examples/checkout/variables.json",
+    "bench": "node examples/build-fixture.mjs && node bench/run.mjs"
   },
   "engines": {
     "node": ">=20"

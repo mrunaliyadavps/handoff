@@ -1,0 +1,664 @@
+{
+  "summary": {
+    "planted": 33,
+    "caught": 33,
+    "pixelOnlyCaught": 4,
+    "clean": 8,
+    "falseAlarms": 0,
+    "gaps": 4,
+    "gapsCaught": 0
+  },
+  "rows": [
+    {
+      "id": "brand-one-shade-off",
+      "area": "Colour",
+      "bug": "Pay button uses #4a3fd5, one shade off the brand token #4b3fd6",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "muted-text-hex",
+      "area": "Colour",
+      "bug": "Muted text hard-coded as #666670 instead of color/muted",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "surface-near-miss",
+      "area": "Colour",
+      "bug": "Order summary background #f5f5f7 instead of color/surface #f6f6f8",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "line-grey",
+      "area": "Colour",
+      "bug": "Divider uses a generic #e5e5e5 grey",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "pure-black-heading",
+      "area": "Colour",
+      "bug": "Heading set to #000000 instead of color/ink",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "pay-label-offwhite",
+      "area": "Colour",
+      "bug": "Pay label #fafafa instead of color/brand-ink #ffffff",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "selected-border-tailwind",
+      "area": "Colour",
+      "bug": "Selected payment method border uses a default Tailwind indigo #4f46e5",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "brand-opacity",
+      "area": "Colour",
+      "bug": "Pay button brand colour at 90% opacity",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "page-padding-20",
+      "area": "Spacing",
+      "bug": "Page padding 20px instead of space/6 (24px)",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": true,
+      "mismatch": 3.38,
+      "failed": [
+        "visual",
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "summary-padding-14",
+      "area": "Spacing",
+      "bug": "Order summary padding 14px",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 1.78,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "summary-gap-10",
+      "area": "Spacing",
+      "bug": "Rows in the order summary 10px apart",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 1.32,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "methods-gap-6",
+      "area": "Spacing",
+      "bug": "Payment methods 6px apart",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.13,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "apply-padding-10",
+      "area": "Spacing",
+      "bug": "Apply button side padding 10px",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.08,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "promo-gap-15",
+      "area": "Spacing",
+      "bug": "Promo row gap 15px",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "summary-radius-14",
+      "area": "Radius",
+      "bug": "Order summary corners 14px instead of radius/lg (16px)",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "method-radius-10",
+      "area": "Radius",
+      "bug": "Payment method corners 10px",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.01,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "pay-radius-6",
+      "area": "Radius",
+      "bug": "Pay button corners 6px",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.01,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "heading-22",
+      "area": "Type",
+      "bug": "Heading 22px instead of font-size/xl (24px)",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.15,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "summary-text-14",
+      "area": "Type",
+      "bug": "Summary rows 14px, between two sizes on the scale",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 1.55,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "hint-text-12",
+      "area": "Type",
+      "bug": "Promo hint 12px instead of font-size/sm (13px)",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.25,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "total-17",
+      "area": "Type",
+      "bug": "Total line 17px",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.8,
+      "failed": [
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "close-no-label",
+      "area": "Accessibility",
+      "bug": "Close button is an SVG icon with no accessible name",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "a11y"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "pay-is-div",
+      "area": "Accessibility",
+      "bug": "Pay button is a div with onclick, so a keyboard user can't pay",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "a11y"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "methods-are-divs",
+      "area": "Accessibility",
+      "bug": "Payment methods are clickable divs with no role",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.13,
+      "failed": [
+        "a11y"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "hint-low-contrast",
+      "area": "Accessibility",
+      "bug": "Promo hint in light grey #a0a0a8, contrast about 2.6:1",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.11,
+      "failed": [
+        "a11y",
+        "tokens"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "no-page-language",
+      "area": "Accessibility",
+      "bug": "Page has no lang attribute, so screen readers guess the language",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "a11y"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "close-is-span",
+      "area": "Accessibility",
+      "bug": "Close control is a span with onclick",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [
+        "a11y"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "radio-missing-state",
+      "area": "Accessibility",
+      "bug": "Payment options use role=radio but never say which one is selected",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.13,
+      "failed": [
+        "a11y"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "close-20px",
+      "area": "Target size",
+      "bug": "Close button shrunk to 20×20px",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": true,
+      "mismatch": 2.22,
+      "failed": [
+        "visual",
+        "targets"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "close-22px",
+      "area": "Target size",
+      "bug": "Close button 22×22px, just under the 24px WCAG minimum",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": true,
+      "mismatch": 2.22,
+      "failed": [
+        "visual",
+        "targets"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "apply-32px",
+      "area": "Target size",
+      "bug": "Apply button 32px tall, under the 44px guideline",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 1,
+      "failed": [],
+      "warnings": 1
+    },
+    {
+      "id": "methods-36px",
+      "area": "Target size",
+      "bug": "Payment methods 36px tall",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.46,
+      "failed": [],
+      "warnings": 3
+    },
+    {
+      "id": "pay-not-pinned",
+      "area": "Layout",
+      "bug": "Pay button no longer sits at the bottom of the screen",
+      "gap": false,
+      "clean": false,
+      "caught": true,
+      "falseAlarm": null,
+      "pixelOnly": true,
+      "mismatch": 11.83,
+      "failed": [
+        "visual"
+      ],
+      "warnings": 0
+    },
+    {
+      "id": "rows-swapped",
+      "area": "Layout",
+      "bug": "Lab visit row shown above the membership row",
+      "gap": true,
+      "clean": false,
+      "caught": false,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.48,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "wrong-price",
+      "area": "Content",
+      "bug": "Pay button says $49.00 instead of $499.00",
+      "gap": true,
+      "clean": false,
+      "caught": false,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0.19,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "close-symbol-name",
+      "area": "Accessibility",
+      "bug": "Close button's only name is the ✕ symbol, which a screen reader reads as \"multiplication x\"",
+      "gap": true,
+      "clean": false,
+      "caught": false,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "focus-ring-removed",
+      "area": "Accessibility",
+      "bug": "Focus ring removed, so keyboard users can't see where they are",
+      "gap": true,
+      "clean": false,
+      "caught": false,
+      "falseAlarm": null,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "as-built",
+      "area": "Clean",
+      "bug": "The good build, unchanged",
+      "gap": false,
+      "clean": true,
+      "caught": null,
+      "falseAlarm": false,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "renamed-classes",
+      "area": "Clean",
+      "bug": "Class name changed from .summary to .order-summary",
+      "gap": false,
+      "clean": true,
+      "caught": null,
+      "falseAlarm": false,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "hex-equals-token",
+      "area": "Clean",
+      "bug": "Brand colour typed as #4b3fd6, the exact token value",
+      "gap": false,
+      "clean": true,
+      "caught": null,
+      "falseAlarm": false,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "rem-units",
+      "area": "Clean",
+      "bug": "Summary padding written as 1rem, which is 16px",
+      "gap": false,
+      "clean": true,
+      "caught": null,
+      "falseAlarm": false,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "extra-wrapper",
+      "area": "Clean",
+      "bug": "Promo text wrapped in an extra div",
+      "gap": false,
+      "clean": true,
+      "caught": null,
+      "falseAlarm": false,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "gap-as-margin",
+      "area": "Clean",
+      "bug": "Methods spaced with token margins on each item",
+      "gap": false,
+      "clean": true,
+      "caught": null,
+      "falseAlarm": false,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "reordered-css",
+      "area": "Clean",
+      "bug": "Same rules, written in a different order",
+      "gap": false,
+      "clean": true,
+      "caught": null,
+      "falseAlarm": false,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [],
+      "warnings": 0
+    },
+    {
+      "id": "named-shorthand",
+      "area": "Clean",
+      "bug": "Padding written as four separate properties with tokens",
+      "gap": false,
+      "clean": true,
+      "caught": null,
+      "falseAlarm": false,
+      "pixelOnly": false,
+      "mismatch": 0,
+      "failed": [],
+      "warnings": 0
+    }
+  ]
+}

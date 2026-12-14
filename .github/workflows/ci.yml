@@ -15,6 +15,8 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm test
+      - name: Planted-bug benchmark
+        run: node bench/run.mjs --ci && cat bench/RESULTS.md >> "$GITHUB_STEP_SUMMARY"
       - name: Demo report in the job summary
         if: always()
         run: |
