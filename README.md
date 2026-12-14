@@ -111,6 +111,28 @@ npm run demo
 
 [`examples/checkout`](examples/checkout) holds a checkout frame as handed off (`design.json`, with the usual mistakes), the same frame after the designer's fixes (`design-fixed.json`), its variables, a faithful build (`good.html`, passes) and a build that only looks right (`drifted.html`, fails). The frame export `reference.png` is rendered on your machine by `examples/build-fixture.mjs`, so pixel comparisons don't depend on another computer's fonts.
 
+## Benchmark: does it catch what a screenshot misses?
+
+[`bench/`](bench) takes the passing checkout build, plants one bug at a time, and runs `handoff verify` on each. The bugs are the ones that show up in real handoffs: a colour one shade off a token, 14px padding on an 8px scale, a `div` posing as a button, a 22px close icon, a missing page language.
+
+| | Handoff | Screenshot comparison only (2% limit) |
+|---|---|---|
+| Planted bugs caught | 33 of 33 | 4 of 33 |
+| False alarms on 8 clean rewrites of the same page | 0 | |
+
+Most of these bugs change less than 1% of the pixels, so a screenshot comparison passes them. Full table: [`bench/RESULTS.md`](bench/RESULTS.md). CI runs the benchmark on every change and fails if a planted bug gets through.
+
+Read the score with care:
+
+- **I wrote the cases knowing what Handoff checks.** 33 of 33 shows the checks work on the bugs they were built for. It says nothing about bugs nobody thought of. The next step is a benchmark on real AI builds of new frames.
+- **It's one screen.** Every case is a variation of the checkout example.
+- **Four known gaps are listed and not caught:** rows in the wrong order (0.5% of pixels, under the 2% limit), a wrong price, an icon whose only name is the ✕ symbol, and a removed focus ring.
+- **It found two bugs in Handoff itself,** both now fixed with tests: a token colour at 90% opacity passed as the token, and the accessibility scan skipped page-level rules such as a missing `lang`.
+
+```bash
+npm run bench
+```
+
 ## Status and honesty
 
 This is v0.1. The example fixtures are generated from an HTML mock of a Figma frame ([`examples/build-fixture.mjs`](examples/build-fixture.mjs)) in the REST API's node format, and `extract-figma.js` is tested against a mock of the Figma Plugin API. `handoff pull` follows the documented REST endpoints but hasn't been run against every plan type yet. Issues and real-world frames that trip it up are very welcome.

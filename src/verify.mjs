@@ -55,10 +55,11 @@ export async function verify(target, o = {}) {
 
     // 2. accessibility
     await page.addScriptTag({ path: require.resolve("axe-core/axe.min.js") });
+    // With no selector, scan the whole document so page-level rules (like a missing lang) are checked too.
     const axe = await page.evaluate(async (sel) => {
-      const r = await window.axe.run(document.querySelector(sel) || document, { runOnly: ["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa", "best-practice"] });
+      const r = await window.axe.run((sel && document.querySelector(sel)) || document, { runOnly: ["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa", "best-practice"] });
       return r.violations.map((v) => ({ id: v.id, impact: v.impact, help: v.help, url: v.helpUrl, nodes: v.nodes.slice(0, 5).map((n) => n.target.join(" ")), count: v.nodes.length }));
-    }, scope);
+    }, o.selector ?? null);
 
     // 3 + 4. computed styles and target sizes
     const styles = await page.evaluate((sel) => {
@@ -170,6 +171,12 @@ export function auditTokens(rows, tokens) {
         if (transparent(c)) continue;
         checked++;
         const hex = toHex(c);
+        // Tokens are solid colours. A token value with opacity shows a different colour on screen.
+        if (c.a < 1) {
+          const name = tokens.colors.get(hex)?.[0];
+          flag(kind, `${hex} at ${Math.round(c.a * 100)}% opacity`, r.sel, name ? `Use "${name}" at full opacity, or add a token for this colour.` : "Use a solid colour token.");
+          continue;
+        }
         if (!colorHex.has(hex)) {
           const near = [...tokens.colors].map(([h, names]) => ({ h, name: names[0], d: distance(c, parseColor(h)) })).sort((a, b) => a.d - b.d)[0];
           flag(kind, hex, r.sel, `Closest token is "${near.name}" (${near.h}).`);
